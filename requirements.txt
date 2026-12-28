@@ -1,0 +1,5 @@
+# Dependency names recovered from the prototype; versions not captured.
+streamlit
+pandas
+requests
+snowflake-snowpark-python

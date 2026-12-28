@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.streamlit/secrets.toml
+*private_key*
+*.pem
+*.p8
+.DS_Store
